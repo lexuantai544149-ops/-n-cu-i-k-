@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nấu Ngon - Công thức nấu ăn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Nấu<span>Ngon</span></div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm tên món hay nguyên liệu">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div class="nav-icons">
+                    <!-- Notification với CSS toggle -->
+                    <div class="notification-wrapper">
+                        <input type="checkbox" id="notification-toggle">
+                        <label for="notification-toggle" class="icon-btn">
+                            <i class="far fa-bell"></i>
+                            <span class="badge">3</span>
+                        </label>
+                        <div class="notification-dropdown">
+                            <div class="notification-header">
+                                <h3>Thông báo</h3>
+                                <button class="mark-all-read">Đánh dấu đã đọc</button>
+                            </div>
+                            <div class="notification-list">
+                                <div class="notification-item unread">
+                                    <div class="notification-icon message">
+                                        <i class="fas fa-comment"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Tin nhắn mới từ Admin</div>
+                                        <div class="notification-text">Chào bạn, chúng tôi đã nhận được câu hỏi của bạn về công thức...</div>
+                                        <div class="notification-time">5 phút trước</div>
+                                    </div>
+                                </div>
+                                <div class="notification-item unread">
+                                    <div class="notification-icon comment">
+                                        <i class="fas fa-reply"></i>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="notification-title">Phản hồi bình luận</div>
+                                        <div class="notification-text">Admin đã phản hồi bình luận của bạn về công thức Phở Bò</div>
+                                        <div class="notification-time">1 giờ trước</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notification-footer">
+                                <a href="notifications.html" class="view-all">Xem tất cả thông báo</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="icon-btn">
+                        <i class="far fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <div class="recipe-card">
+                <div class="recipe-image"></div>
+                <div class="recipe-content">
+                    <h1 class="recipe-title">Cách nấu Phở Bò truyền thống</h1>
+                    <div class="recipe-meta">
+                        <span class="meta-item"><i class="far fa-clock"></i> 120 phút</span>
+                        <span class="meta-item"><i class="far fa-user"></i> 4 người</span>
+                        <span class="meta-item"><i class="fas fa-fire"></i> Trung bình</span>
+                    </div>
+                    <p class="recipe-description">
+                        Phở bò là món ăn truyền thống của Việt Nam, nổi tiếng với hương vị đậm đà từ nước dùng được hầm từ xương bò cùng các gia vị đặc trưng. Cùng học cách nấu phở bò chuẩn vị tại nhà với công thức chi tiết này.
+                    </p>
+                    <div class="recipe-actions">
+                        <button class="btn btn-primary"><i class="far fa-heart"></i> Yêu thích</button>
+                        <button class="btn btn-outline"><i class="far fa-comment"></i> Bình luận</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="card">
+                    <h3 class="card-title"><i class="fas fa-bell"></i> Thông báo gần đây</h3>
+                    <div class="notification-page-item">
+                        <div class="notification-icon comment">
+                            <i class="fas fa-reply"></i>
+                        </div>
+                        <div class="notification-content">
+                            <div class="notification-title">Phản hồi bình luận</div>
+                            <div class="notification-text">Admin đã phản hồi bình luận của bạn về công thức Bánh xèo</div>
+                            <div class="notification-time">3 ngày trước</div>
+                        </div>
+                    </div>
+                    <div class="notification-page-item">
+                        <div class="notification-icon message">
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <div class="notification-content">
+                            <div class="notification-title">Tin nhắn từ Admin</div>
+                            <div class="notification-text">Công thức mới đã được cập nhật theo góp ý của bạn</div>
+                            <div class="notification-time">1 tuần trước</div>
+                        </div>
+                    </div>
+                    <div class="view-all-container">
+                        <a href="notifications.html" class="view-all-btn">Xem tất cả thông báo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbox với CSS toggle -->
+    <div class="chatbox-container">
+        <input type="checkbox" id="chatbox-toggle">
+        <label for="chatbox-toggle" class="chatbox-toggle">
+            <i class="far fa-comment"></i>
+        </label>
+        <div class="chatbox">
+            <div class="chatbox-header">
+                <div class="chatbox-title">
+                    <div class="admin-avatar">A</div>
+                    <div>
+                        <div>Hỗ trợ NấuNgon</div>
+                        <div class="admin-status">Đang trực tuyến</div>
+                    </div>
+                </div>
+                <label for="chatbox-toggle" class="chatbox-close">
+                    <i class="fas fa-times"></i>
+                </label>
+            </div>
+            <div class="chatbox-messages">
+                <div class="message admin">
+                    Xin chào! Tôi có thể giúp gì cho bạn?
+                    <div class="message-time">10:00</div>
+                </div>
+                <div class="message user">
+                    Tôi có thắc mắc về công thức nấu phở bò
+                    <div class="message-time">10:02</div>
+                </div>
+                <div class="message admin">
+                    Vâng, tôi sẵn sàng giải đáp. Bạn có thắc mắc gì về công thức?
+                    <div class="message-time">10:03</div>
+                </div>
+            </div>
+            <div class="chatbox-input">
+                <input type="text" placeholder="Nhập tin nhắn... (Tính năng đang phát triển)" disabled>
+                <button class="chatbox-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

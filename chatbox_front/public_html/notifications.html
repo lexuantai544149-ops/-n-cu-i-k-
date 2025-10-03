@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông báo - Nấu Ngon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Nấu<span>Ngon</span></div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm tên món hay nguyên liệu">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div class="nav-icons">
+                    <a href="index.html" class="icon-btn">
+                        <i class="fas fa-home"></i>
+                    </a>
+                    <button class="icon-btn">
+                        <i class="far fa-user"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Notifications Page -->
+    <div class="container">
+        <div class="notifications-page">
+            <h1 class="page-title">Tất cả thông báo</h1>
+            
+            <div class="notifications-list">
+                <div class="notification-full-item unread">
+                    <div class="notification-icon message">
+                        <i class="fas fa-comment"></i>
+                    </div>
+                    <div class="notification-content">
+                        <div class="notification-title">Tin nhắn mới từ Admin</div>
+                        <div class="notification-text">Chào bạn, chúng tôi đã nhận được câu hỏi của bạn về công thức nấu phở bò và sẽ phản hồi sớm nhất có thể.</div>
+                        <div class="notification-time">5 phút trước</div>
+                    </div>
+                </div>
+                
+                <div class="notification-full-item unread">
+                    <div class="notification-icon comment">
+                        <i class="fas fa-reply"></i>
+                    </div>
+                    <div class="notification-content">
+                        <div class="notification-title">Phản hồi bình luận</div>
+                        <div class="notification-text">Admin đã phản hồi bình luận của bạn về công thức Phở Bò: "Cảm ơn bạn đã chia sẻ ý kiến!"</div>
+                        <div class="notification-time">1 giờ trước</div>
+                    </div>
+                </div>
+                
+                <div class="notification-full-item">
+                    <div class="notification-icon comment">
+                        <i class="fas fa-reply"></i>
+                    </div>
+                    <div class="notification-content">
+                        <div class="notification-title">Phản hồi bình luận</div>
+                        <div class="notification-text">Admin đã phản hồi bình luận của bạn về công thức Bánh xèo</div>
+                        <div class="notification-time">3 ngày trước</div>
+                    </div>
+                </div>
+                
+                <div class="notification-full-item">
+                    <div class="notification-icon message">
+                        <i class="fas fa-comment"></i>
+                    </div>
+                    <div class="notification-content">
+                        <div class="notification-title">Tin nhắn từ Admin</div>
+                        <div class="notification-text">Công thức mới đã được cập nhật theo góp ý của bạn</div>
+                        <div class="notification-time">1 tuần trước</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .notifications-page {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .page-title {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: var(--dark-color);
+            font-weight: 700;
+        }
+        
+        .notifications-list {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            overflow: hidden;
+        }
+        
+        .notification-full-item {
+            padding: 20px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            transition: background-color 0.2s;
+        }
+        
+        .notification-full-item:hover {
+            background-color: var(--light-gray);
+        }
+        
+        .notification-full-item.unread {
+            background-color: #fff8e1;
+        }
+        
+        .notification-full-item:last-child {
+            border-bottom: none;
+        }
+    </style>
+</body>
+</html>
